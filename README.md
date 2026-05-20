@@ -31,4 +31,4 @@
 
 Ojo
 
-![Anna GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&theme=date_night&show_icons=true)
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=AnnaBea99&show_icons=true&theme=date_night)
