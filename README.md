@@ -1,7 +1,7 @@
 <h1>Hello, I'm Anna Beatriz ★*☆♪☆*: .｡. o(≧▽≦)o .｡.:*★*☆♪☆</h1>
 
-<pre align="center">
-<p>
+<pre>
+<p align="center">
 <span style="font-size: 24px;">★*☆♪☆*★*☆♪☆*★*☆♪☆*★*☆♪☆*★*☆♪☆*★*☆♪☆*★*☆♪☆*★*☆♪☆*★</span>
 <span style="font-size: 18px;">🎓 Postgraduate Degree in <b>Data Science & Analytics</b> @ PUC-Rio.</span>
 <span style="font-size: 18px;">🏛️ Technologist in <b>Systems Analysis & Development</b> @ IFSP</span>
